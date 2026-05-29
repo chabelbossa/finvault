@@ -1,6 +1,26 @@
-# FinVault - Portfolio Management System
+# FinVault | Portfolio Management System
+
+This fork has been prepared as **FinVault**. The frontend uses a violet, teal, and orange professional palette, and the backend now includes a local H2 development profile so the project can be verified without a hosted MySQL service.
 
 A full-stack financial portfolio management application that enables users to track investments, manage assets, and analyze portfolio performance with real-time market data.
+
+## Portfolio Snapshot
+
+![FinVault dashboard](docs/screenshots/finvault.png)
+
+FinVault is a full-stack portfolio tracker for investment holdings, allocation analysis, watchlists, market data, and personal finance dashboards.
+
+**Resume highlights**
+
+- Customized a React and Spring Boot financial dashboard with professional naming, color system, and local demo defaults.
+- Preserved JWT authentication, asset CRUD, portfolio allocation, market data integrations, watchlists, and performance reporting.
+- Verified the frontend build and backend Maven package with a local H2 development profile.
+
+**Local verification**
+
+- Frontend: `npm run build`
+- Backend: `mvn package -DskipTests`
+- Screenshot: `docs/screenshots/finvault.png`
 
 ![Java](https://img.shields.io/badge/Java-17-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0-brightgreen)
@@ -699,7 +719,9 @@ Developed as a portfolio project to demonstrate full-stack development skills wi
 
 ## 📸 Screenshots
 
-Screenshots coming soon. The application features:
+![FinVault dashboard](docs/screenshots/finvault.png)
+
+The application features:
 - Professional dashboard with portfolio overview
 - Real-time asset management interface
 - Interactive performance charts

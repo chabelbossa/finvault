@@ -42,7 +42,7 @@ export default function AboutUs({ setCurrentPage }) {
           </h1>
           
           <p className="mt-6 text-lg text-slate-300 max-w-2xl mx-auto md:mx-0">
-            We built FinVault because we were tired of checking three different broker apps or updating a broken spreadsheet just to see our net worth. Simple, fast, distraction-free.
+            FinVault keeps the portfolio experience simple, fast, and personalized for portfolio presentation, without noisy dashboards or scattered spreadsheets.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
@@ -97,7 +97,7 @@ export default function AboutUs({ setCurrentPage }) {
                 We just wanted a clean dashboard to track our investments in one place without distractions. 
               </p>
               <p className="mt-4 text-slate-600 dark:text-slate-300 leading-relaxed text-[17px]">
-                So we built FinVault. A secure tool designed by developers who invest. Built for people who just want to know where their money is.
+                So we built FinVault. A secure tool designed for practical investors who want to know where their money is.
               </p>
             </div>
           </div>

@@ -104,17 +104,17 @@ export default function Dashboard({ auth, setCurrentPage }) {
   const [hoveredSymbol, setHoveredSymbol] = useState(null);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-100 via-slate-50 to-blue-50 dark:from-slate-950 dark:via-slate-950 dark:to-slate-900 pb-12">
+    <div className="min-h-screen bg-gradient-to-b from-violet-50 via-slate-50 to-teal-50 dark:from-slate-950 dark:via-slate-950 dark:to-violet-950 pb-12">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
         {/* Header */}
         <div className="relative overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white/80 dark:bg-slate-900/70 backdrop-blur-xl p-6 sm:p-8 shadow-lg shadow-slate-200/40 dark:shadow-black/20">
-          <div className="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-cyan-400/10 dark:bg-cyan-500/10 blur-3xl pointer-events-none" />
-          <div className="absolute -bottom-20 -left-12 w-56 h-56 rounded-full bg-indigo-400/10 dark:bg-indigo-500/10 blur-3xl pointer-events-none" />
+          <div className="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-teal-400/10 dark:bg-teal-500/10 blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-20 -left-12 w-56 h-56 rounded-full bg-violet-400/10 dark:bg-violet-500/10 blur-3xl pointer-events-none" />
         <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="min-w-0">
-            <p className="text-xs uppercase tracking-[0.18em] text-cyan-700 dark:text-cyan-400 font-semibold">Portfolio Command Center</p>
+            <p className="text-xs uppercase tracking-[0.18em] text-violet-700 dark:text-violet-300 font-semibold">Portfolio Command Center</p>
             <h1 className="text-4xl font-bold text-slate-900 dark:text-white mt-1">
-              Welcome back, <span className="bg-gradient-to-r from-cyan-500 to-indigo-600 bg-clip-text text-transparent">{userName}</span>
+              Welcome back, <span className="bg-gradient-to-r from-violet-600 to-teal-500 bg-clip-text text-transparent">{userName}</span>
             </h1>
             <p className="mt-2 text-lg text-slate-600 dark:text-slate-300">
               Here's your portfolio overview • {new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
@@ -134,7 +134,7 @@ export default function Dashboard({ auth, setCurrentPage }) {
                     }
                   }, 50);
                 }}
-                className="flex items-center justify-center gap-2 px-5 py-2.5 bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white rounded-lg shadow-sm font-medium transition-all"
+                className="flex items-center justify-center gap-2 px-5 py-2.5 bg-gradient-to-r from-violet-600 to-teal-500 hover:from-violet-500 hover:to-teal-400 text-white rounded-lg shadow-sm font-medium transition-all"
               >
                 <PlusCircle className="w-5 h-5" />
                 <span>Add Asset</span>

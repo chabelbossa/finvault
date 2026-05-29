@@ -69,7 +69,7 @@ export default function Navbar({ auth, setCurrentPage, currentPage = "home" }) {
                   setCurrentPage("home");
                 }
               }}
-              className="text-2xl sm:text-3xl font-black bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 bg-clip-text text-transparent cursor-pointer hover:from-cyan-400 hover:via-blue-500 hover:to-indigo-500 transition-all duration-300 select-none shrink-0"
+              className="text-2xl sm:text-3xl font-black bg-gradient-to-r from-violet-600 via-teal-500 to-orange-500 bg-clip-text text-transparent cursor-pointer hover:from-violet-500 hover:via-teal-400 hover:to-orange-400 transition-all duration-300 select-none shrink-0"
             >
               FinVault
             </div>
@@ -108,8 +108,8 @@ export default function Navbar({ auth, setCurrentPage, currentPage = "home" }) {
                     aria-current={currentPage === "settings" ? "page" : undefined}
                     className={`p-2.5 rounded-xl border transition-all ${
                       currentPage === "settings"
-                        ? "border-cyan-500/50 bg-cyan-500/10 text-cyan-700 dark:text-cyan-400"
-                        : "border-cyan-200/50 dark:border-cyan-800/50 bg-gradient-to-r from-cyan-500/10 to-blue-600/10 hover:from-cyan-500/20 hover:to-blue-600/20 text-slate-700 dark:text-slate-200"
+                        ? "border-violet-500/50 bg-violet-500/10 text-violet-700 dark:text-violet-300"
+                        : "border-violet-200/50 dark:border-violet-800/50 bg-gradient-to-r from-violet-500/10 to-teal-500/10 hover:from-violet-500/20 hover:to-teal-500/20 text-slate-700 dark:text-slate-200"
                     }`}
                   >
                     <Settings className="w-5 h-5" />
@@ -119,9 +119,9 @@ export default function Navbar({ auth, setCurrentPage, currentPage = "home" }) {
                     <button
                       type="button"
                       onClick={() => setShowUserDropdown(!showUserDropdown)}
-                      className="flex items-center gap-2 sm:gap-3 pl-2 pr-3 py-2 sm:py-2.5 rounded-xl bg-gradient-to-r from-cyan-500/10 to-blue-600/10 hover:from-cyan-500/20 hover:to-blue-600/20 border border-cyan-200/50 dark:border-cyan-800/50 transition-all duration-300 max-w-[200px]"
+                      className="flex items-center gap-2 sm:gap-3 pl-2 pr-3 py-2 sm:py-2.5 rounded-xl bg-gradient-to-r from-violet-500/10 to-teal-500/10 hover:from-violet-500/20 hover:to-teal-500/20 border border-violet-200/50 dark:border-violet-800/50 transition-all duration-300 max-w-[200px]"
                     >
-                      <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-white font-bold text-xs sm:text-sm shadow-lg shrink-0">
+                      <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gradient-to-br from-violet-600 to-teal-500 flex items-center justify-center text-white font-bold text-xs sm:text-sm shadow-lg shrink-0">
                         {userInitials}
                       </div>
                       <span className="font-medium text-gray-800 dark:text-gray-200 truncate hidden sm:block">{userName}</span>

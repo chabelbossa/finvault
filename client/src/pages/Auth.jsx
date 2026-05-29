@@ -10,8 +10,8 @@ export default function AuthPage({ auth }) {
     return (
         <div className="
             min-h-screen 
-            bg-gradient-to-br from-gray-50 to-gray-100 
-            dark:from-black dark:to-slate-950
+            bg-gradient-to-br from-violet-50 via-white to-teal-50
+            dark:from-slate-950 dark:via-slate-950 dark:to-violet-950
             flex items-center justify-center 
             p-4 px-6 
         ">
@@ -20,7 +20,7 @@ export default function AuthPage({ auth }) {
                 {/* Branding */}
                 <div className="text-center mb-8">
                     <div className="flex items-center justify-center gap-3 mb-2">
-                        <BarChart3 className="w-8 h-8 text-slate-700 dark:text-slate-300" />
+                        <BarChart3 className="w-8 h-8 text-violet-600 dark:text-teal-300" />
                         <h1 className="
                             text-4xl font-bold 
                             text-slate-900 dark:text-white
@@ -54,7 +54,7 @@ export default function AuthPage({ auth }) {
                             className={`
                                 flex-1 py-2.5 px-4 rounded-md font-semibold transition flex items-center justify-center gap-2
                                 ${mode === 'login'
-                                    ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-400 shadow-md'
+                                    ? 'bg-white dark:bg-slate-700 text-violet-600 dark:text-violet-300 shadow-md'
                                     : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200'
                                 }
                             `}
@@ -68,7 +68,7 @@ export default function AuthPage({ auth }) {
                             className={`
                                 flex-1 py-2.5 px-4 rounded-md font-semibold transition flex items-center justify-center gap-2
                                 ${mode === 'register'
-                                    ? 'bg-white dark:bg-slate-700 text-green-600 dark:text-green-400 shadow-md'
+                                    ? 'bg-white dark:bg-slate-700 text-teal-600 dark:text-teal-300 shadow-md'
                                     : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200'
                                 }
                             `}

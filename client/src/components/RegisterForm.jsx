@@ -243,7 +243,7 @@ export default function RegisterForm({ auth }) {
             <button
                 type="submit"
                 disabled={loading || !formData.email || !formData.password || !passwordsMatch || !acceptedTerms}
-                className="w-full py-3.5 rounded-xl text-white font-semibold bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 disabled:opacity-60 disabled:cursor-not-allowed shadow-sm transition-all duration-200 flex items-center justify-center gap-3"
+                className="w-full py-3.5 rounded-xl text-white font-semibold bg-gradient-to-r from-violet-600 to-teal-500 hover:from-violet-500 hover:to-teal-400 disabled:opacity-60 disabled:cursor-not-allowed shadow-sm transition-all duration-200 flex items-center justify-center gap-3"
             >
                 {loading ? (
                     <>
@@ -270,7 +270,7 @@ export default function RegisterForm({ auth }) {
                         <div className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed space-y-3">
                             {modalContent === 'terms' ? (
                                 <>
-                                    <p>By using FinVault, you agree to play nice. We built this tool to help you track your portfolio, not to give professional financial advice.</p>
+                                    <p>By using FinVault, you agree to play nice. This tool helps you track your portfolio; it does not give professional financial advice.</p>
                                     <p>You are solely responsible for your own investment decisions. Don't use the platform for illegal activities, don't try to hack our servers, and we'll get along great.</p>
                                     <p>We reserve the right to suspend accounts that abuse the platform. Simple as that.</p>
                                 </>

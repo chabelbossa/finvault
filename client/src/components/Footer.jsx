@@ -20,7 +20,7 @@ export default function Footer({ setCurrentPage }) {
                     {/* Brand Column */}
                     <div className="lg:col-span-2 space-y-6">
                         <div className="flex items-center gap-2">
-                            <span className="text-2xl font-bold bg-gradient-to-r from-cyan-600 to-blue-600 bg-clip-text text-transparent">FinVault</span>
+                            <span className="text-2xl font-bold bg-gradient-to-r from-violet-600 via-teal-500 to-orange-500 bg-clip-text text-transparent">FinVault</span>
                         </div>
                         <p className="text-slate-500 dark:text-slate-400 max-w-sm leading-relaxed">
                             A straightforward portfolio tracker. Built by developers for people who just want to see their numbers without the noise.
@@ -72,7 +72,7 @@ export default function Footer({ setCurrentPage }) {
                     <div className="flex items-start gap-3 text-slate-400 dark:text-slate-500 text-xs leading-relaxed">
                         <ShieldAlert className="w-5 h-5 shrink-0 mt-0.5" />
                         <p>
-                            <strong>Important:</strong> FinVault is a tool to track your portfolio, not a registered financial advisor. We don't give financial or trading advice. Markets are volatile, so always do your own research or talk to a professional before making investment decisions.
+                            <strong>Important:</strong> FinVault is a tool to track your portfolio, not a registered financial advisor. We do not give financial or trading advice. Markets are volatile, so always do your own research or talk to a professional before making investment decisions.
                         </p>
                     </div>
                 </div>

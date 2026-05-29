@@ -133,7 +133,7 @@ export default function LoginForm({ auth, onSwitchToForgot }) {
             <button
                 type="submit"
                 disabled={loading || !formData.email.trim() || !formData.password}
-                className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 font-semibold text-white transition-all disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-sm"
+                className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-violet-600 to-teal-500 hover:from-violet-500 hover:to-teal-400 font-semibold text-white transition-all disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-sm"
             >
                 {loading ? (
                     <>
